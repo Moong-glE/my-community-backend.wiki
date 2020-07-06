@@ -21,3 +21,5 @@ export CPPFLAGS="-I/usr/local/opt/openssl/include"
 ```
 
 I referenced [here](https://github.com/python-pillow/Pillow/issues/3438#issuecomment-569574685).
+
+_Written by [@hihiboss](https://github.com/hihiboss)_
